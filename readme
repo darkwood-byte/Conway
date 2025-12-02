@@ -1,0 +1,22 @@
+MAKEFILE werkt mogelijk niet. . .
+De gebruikte makefile in de demonstratie is Makefile_local_use'
+De huidige makefile werkt ook op mijn OS maar staat niet in het filmpje.
+Indien deze niet werkt kunt u de backup MAKEFILE gebruiken hoewel de eerste gewoon zou moeten werken.
+De makefiles ondersteunen:
+make 
+make clean
+make rebuild
+
+Ook is er voor deze inlever poging ervanuit gegaan dat er geen aanpasingen gemaakt mochten worden aan het portofolio. . .
+
+Met vriendelijk groet,
+Hugo Verkade.
+
+hugo@hugo-HP-EliteBook-850-G6:~/conway/conway_build$ make rebuild
+rm -f main.o engine.o game.o ui.o input.o main
+gcc -std=c99 -Wall -Wextra -Wpedantic -Wconversion  -c main.c -o main.o
+gcc -std=c99 -Wall -Wextra -Wpedantic -Wconversion  -c engine.c -o engine.o
+gcc -std=c99 -Wall -Wextra -Wpedantic -Wconversion  -c game.c -o game.o
+gcc -std=c99 -Wall -Wextra -Wpedantic -Wconversion  -c ui.c -o ui.o
+gcc -std=c99 -Wall -Wextra -Wpedantic -Wconversion  -c input.c -o input.o
+gcc -std=c99 -Wall -Wextra -Wpedantic -Wconversion  -o main main.o engine.o game.o ui.o input.o -lSDL3 
